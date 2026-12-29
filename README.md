@@ -4,6 +4,8 @@
 
 ## 第一次对比，先看第 06 组
 
+[查看三款赛车的 15 项实测结果和复测方法](02-threejs-webgl/06-threejs-racing-spec/README.md)。表内单列网页加载问题，标明测试使用的版本与修补记录。
+
 1. 打开[赛车任务要求](02-threejs-webgl/06-threejs-racing-spec/prompt.zh.txt)。选定一项可以直接判断的行为，例如“跑完三圈后能否重新开始”。
 2. 下载仓库，在相同设备和浏览器中逐一打开 [DeepSeek](02-threejs-webgl/06-threejs-racing-spec/deepseek-v4.1-flash/index.html)、[GLM 5.3 Flash](02-threejs-webgl/06-threejs-racing-spec/glm-5.3-flash/index.html) 和 [GLM 5.4](02-threejs-webgl/06-threejs-racing-spec/glm-5.4/index.html) 的本地文件。这里的链接指向源码，运行时需要联网加载 Three.js。
 3. 记录按键响应、对手数量、计圈、实时名次和重新开始的表现。白屏时先确认依赖是否加载。未测试、环境阻塞和功能失败应分开记录。
@@ -36,7 +38,7 @@
 | 03 | 动物 × 载具（48 条） | SVG | — |
 | 04 | 三维鹈鹕（WebGL） | WebGL | 全部 |
 | 05 | 霓虹赛车 | WebGL | 全部 |
-| 06 | 街机赛车（完整规格） | WebGL | 全部 |
+| 06 | [街机赛车（完整规格）](02-threejs-webgl/06-threejs-racing-spec/README.md) | WebGL | 全部 |
 | 07 | 太阳系 | WebGL | — |
 | 08 | Yonkers 机甲（需 OSM 数据） | WebGL | — |
 | 09 | 黑洞 / 路径追踪 / 流体（3 条） | WebGL 着色 | — |
@@ -52,8 +54,8 @@
 | 19 | /swarm 多智能体 | 游戏 | — |
 | 20 | Tree appreciator / 浣熊劫案 | 游戏 | — |
 | 21 | 诗句：明月松间照，清泉石上流 | WebGL | 全部 |
-| 22 | 诗句：大漠孤烟直，长河落日圆 | WebGL | — |
-| 23 | 诗句：孤舟蓑笠翁，独钓寒江雪 | WebGL | — |
+| 22 | 诗句：大漠孤烟直，长河落日圆 | WebGL | [0/3 · 暂缺](02-threejs-webgl/poem-results.md) |
+| 23 | 诗句：孤舟蓑笠翁，独钓寒江雪 | WebGL | [0/3 · 暂缺](02-threejs-webgl/poem-results.md) |
 
 「全部」指 `deepseek-v4.1-flash`、`glm-5.3-flash`、`glm-5.4` 三个模型；「—」表示目前只提交了提示词，产出待补。21–23 为本仓库新增的诗句系列。
 
